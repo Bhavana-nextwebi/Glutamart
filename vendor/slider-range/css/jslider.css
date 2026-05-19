@@ -1,0 +1,173 @@
+/*.layout-slider { margin-bottom: 0px; width: 50%; }
+	 .layout-slider-settings { font-size: 12px; padding-bottom: 10px; }
+	 .layout-slider-settings pre { font-family: Courier; }
+  .jslider { display: block; width: 100%; height: 1em; position: relative; top: 0.6em; font-family: Arial, sans-serif; }
+  .jslider table { width: 100%; border-collapse: collapse; border: 0; }
+  .jslider td, .jslider th { padding: 0; vertical-align: top; text-align: left; border: 0; }
+
+  .jslider table,
+  .jslider table tr,
+  .jslider table tr td { width: 100%; vertical-align: top; }
+
+  .jslider .jslider-bg { position: relative; }
+  .jslider .jslider-bg i { height: 3px; position: absolute; font-size: 0; top: 0; }
+  .jslider .jslider-bg .l { width: 10%; background-position: 0 0; left: 0; }
+  .jslider .jslider-bg .f { width: 80%; left: 10%; background-repeat: repeat-x; background-position: 0 -20px; }
+  .jslider .jslider-bg .r { width: 10%; left: 90%; background-position: right 0; }
+  .jslider .jslider-bg .v { position: absolute; width: 60%; left: 20%; top: 0; height: 3px; background-repeat: repeat-x; background-position: 0 -40px; }
+
+  .jslider .jslider-pointer { width: 15px; height: 15px; background-position: 0 -60px; position: absolute; left: 20%; top: -6px; margin-left: -6px; cursor: pointer; cursor: hand; }
+  .jslider .jslider-pointer-hover { background-position: -20px -60px; }
+  .jslider .jslider-pointer-to { left: 80%; }
+
+  .jslider .jslider-label { font-size: 9px; line-height: 12px; color: black; opacity: 0.4; white-space: nowrap; padding: 0px 2px; position: absolute; top: -18px; left: 0px; }
+  .jslider .jslider-label-to { left: auto; right: 0; }
+
+  .jslider .jslider-value { font-size: 9px; white-space: nowrap; padding: 1px 2px 0; position: absolute; top: -19px; left: 20%; background: white; line-height: 12px; -moz-border-radius: 2px; -webkit-border-radius: 2px; -o-border-radius: 2px; border-radius: 2px; }
+  .jslider .jslider-value-to { left: 80%; }
+
+  .jslider .jslider-label small,
+  .jslider .jslider-value small { position: relative; top: -0.4em; }
+
+  .jslider .jslider-scale { position: relative; top: 9px; }
+  .jslider .jslider-scale span { position: absolute; height: 5px; border-left: 1px solid #999; font-size: 0; }
+  .jslider .jslider-scale ins { font-size: 9px; text-decoration: none; position: absolute; left: 0px; top: 5px; color: #999; }
+
+  .jslider-single .jslider-pointer-to,
+  .jslider-single .jslider-value-to,
+  .jslider-single .jslider-bg .v,
+  .jslider-limitless .jslider-label { display: none; }*/
+
+
+/**/
+/* widget filter-price */
+/**/
+.price_slider_wrapper {
+    padding-top: 23px;
+    margin-left: 15px;
+    margin-right: 40px;
+    width: 195px;
+}
+
+    .price_slider_wrapper .price_slider {
+        height: 6px;
+        width: 100%;
+        position: relative;
+        background-color: #a9b5c1;
+        -webkit-box-sizing: border-box;
+        -moz-box-sizing: border-box;
+        box-sizing: border-box;
+        -webkit-border-radius: 10px;
+        -moz-border-radius: 10px;
+        border-radius: 10px;
+    }
+
+.price_slider {
+    margin-bottom: 30px;
+}
+
+    .price_slider .ui-slider-range {
+        height: 6px;
+        position: absolute;
+        background-color: #ffc107;
+        -webkit-border-radius: 10px;
+        -moz-border-radius: 10px;
+        border-radius: 10px;
+    }
+
+    .price_slider .ui-slider-handle {
+        width: 0px;
+        height: 0px;
+        top: -6px;
+        position: absolute;
+        -webkit-transition: all 0s ease;
+        -moz-transition: all 0s ease;
+        -o-transition: all 0s ease;
+        transition: all 0s ease;
+    }
+
+        .price_slider .ui-slider-handle:before {
+            content: '';
+            position: absolute;
+            z-index: 2;
+            -webkit-transform: translateX(-50%);
+            -moz-transform: translateX(-50%);
+            -ms-transform: translateX(-50%);
+            -o-transform: translateX(-50%);
+            transform: translateX(-50%);
+            width: 18px;
+            height: 18px;
+            /*background: #ffc107;
+            border: 2px solid #ffffff;*/
+            -webkit-border-radius: 50%;
+            -moz-border-radius: 50%;
+            border-radius: 50%;
+        }
+
+        .price_slider .ui-slider-handle .price_label {
+            position: relative;
+            top: -25px;
+            -webkit-transform: translateX(-50%);
+            -moz-transform: translateX(-50%);
+            -ms-transform: translateX(-50%);
+            -o-transform: translateX(-50%);
+            transform: translateX(-50%);
+            /*font-family: Montserrat;*/
+        }
+
+            .price_slider .ui-slider-handle .price_label sup {
+                font-size: 0.9em;
+                color: #333;
+            }
+
+sup {
+    line-height: 1;
+    top: auto;
+    vertical-align: super;
+}
+
+.price_slider_wrapper .price_slider_amount {
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+    -moz-box-pack: justify;
+    -webkit-justify-content: space-between;
+    -ms-flex-pack: justify;
+    justify-content: space-between;
+    -webkit-box-align: baseline;
+    -moz-box-align: baseline;
+    -webkit-align-items: baseline;
+    -ms-flex-align: baseline;
+    align-items: baseline;
+}
+
+    .price_slider_wrapper .price_slider_amount .button {
+        -webkit-box-ordinal-group: 3;
+        -moz-box-ordinal-group: 3;
+        -webkit-order: 2;
+        -ms-flex-order: 2;
+        order: 2;
+    }
+
+    .price_slider_wrapper .price_slider_amount .price_label {
+        display: inline-block;
+    }
+
+        .price_slider_wrapper .price_slider_amount .price_label span {
+            display: -ms-flexbox;
+        }
+
+    .price_slider_wrapper .price_slider_amount.addon .price_label span {
+        display: inline-block;
+        padding: 1px 18px;
+        margin-right: 5px;
+        vertical-align: middle;
+        border: 1px solid #e6e6e6;
+    }
+
+    .price_slider_wrapper .price_slider_amount .clear {
+        display: none;
+    }

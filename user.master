@@ -1,0 +1,452 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="user.master.cs" Inherits="user" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Magic Potions</title>
+    <meta name="keywords" content="Ecommerce Website">
+    <meta name="description" content="Ecommerce Website">
+    <meta name="author" content="Nextwebi">
+    <link rel="shortcut icon" href="img/favicon1.png" type="image/png">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap-theme.css">
+    <link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.min.css">
+    <link rel="stylesheet" href="vendor/font-material/css/material-design-iconic-font.min.css">
+    <link rel="stylesheet" href="vendor/owl.carousel/assets/owl.carousel.css">
+    <link rel="stylesheet" href="vendor/magnific-popup/magnific-popup.css">
+    <link rel="stylesheet" href="vendor/nivo-slider/css/nivo-slider.css">
+    <link rel="stylesheet" href="vendor/nivo-slider/css/animate.css">
+    <link rel="stylesheet" href="vendor/nivo-slider/css/style.css">
+    <link rel="stylesheet" href="vendor/slider-range/css/jslider.css">
+    <link rel="stylesheet" href="css/theme-global.css">
+    <link rel="stylesheet" href="css/theme-animate.css">
+    <link rel="stylesheet" href="css/theme-product.css">
+    <link rel="stylesheet" href="css/theme-product-list.css">
+    <link rel="stylesheet" href="css/theme-blog.css">
+    <link rel="stylesheet" href="css/theme-responsive.css">
+    <link rel="stylesheet" href="css/custom1.css">
+    <link href="css/jquery-ui.min.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body class="index home-1">
+    <form id="form1" runat="server">
+        <div id="all">
+            <header id="top-header">
+                <div class="header-topbar">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-5 col-md-5 col-sm-6 col-xs-8">
+                            </div>
+                            <div class="col-lg-7 col-md-7 col-sm-6 col-xs-4">
+                                <div class="header_user_info pull-right">
+                                    <div data-toggle="dropdown" class="dropdown-title">
+                                        <a href="/my-profile.aspx" title="My account"><i class="fa fa-user"></i></a>
+                                    </div>
+                                    <ul class="links">
+                                        <li id="">
+                                            <a href="/my-profile.aspx" title="My account"><i class="fa fa-user"></i></a>
+                                        </li>
+                                        <li id="liAccount" runat="server" class="last">
+                                            <a href="/my-profile.aspx" title="Login">Account</a>
+                                        </li>
+                                        <%--<li class="last">
+                                            <a href="#" title="My wishlists">Wishlists</a>
+                                        </li>--%>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="header-main">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-3 col-md-3 col-sm-5 col-xs-5">
+                                <div class="logo">
+                                    <a href="default.aspx" title="Glutamart">
+                                        <img class="img-responsive" alt="Magic Potions - Logo" src="img/logo.png" alt="">
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="col-lg-9 col-md-9 col-sm-7 col-xs-7">
+                                <div class="topheader-navholder">
+                                    <div class="topheader-navholder-lf">
+
+                                        <div id="liLogName" runat="server" class="block-cart dropdown-over pull-right">
+                                            <!--<div data-toggle="dropdown" class="dropdown-title">-->
+                                            <div class="dropdown-title">
+                                                <a href="/my-profile.aspx" title="Shopping cart">
+                                                    <span class="title-cart">
+                                                        <img alt="user" src="img/user-icon.png" />
+                                                        <spn class="hidden-xs"> <%=strUserName %></spn>
+                                                    </span>
+                                                </a>
+                                            </div>
+
+                                        </div>
+                                        <div id="block-cart" class="block-cart dropdown-over pull-right">
+                                            <!--<div data-toggle="dropdown" class="dropdown-title">-->
+                                            <div class="dropdown-title">
+                                                <a href="shopping-cart.aspx" title="Shopping cart">
+                                                    <span class="title-cart">
+                                                        <img alt="Shopping Bag" src="img/shopping-bag.png" /></span>
+                                                    <span class="ajax_cart_quantity crtQty">0</span>
+                                                </a>
+                                            </div>
+                                            <!--<div class="dropdown-content">
+											<div class="cart_block_list">
+												<table class="cart">
+													<tbody>
+														<tr>
+															<td class="product-thumbnail">
+																<a href="page-detail.html">
+																	<img width="80" height="107" alt="" class="img-responsive" src="img/product/1.jpg">
+																</a>
+															</td>
+															<td class="product-name">
+																<a href="page-detail.html">Tulipa floriade - red</a>
+																<br><span class="amount"><strong>€28.98</strong></span>
+															</td>
+															<td class="product-actions">
+																<a title="Remove this item" class="remove" href="#">
+																	<i class="fa fa-times"></i>
+																</a>
+															</td>
+														</tr>
+														<tr>
+															<td class="product-thumbnail">
+																<a href="page-detail.html">
+																	<img width="80" height="107" alt="" class="img-responsive" src="img/product/2.jpg">
+																</a>
+															</td>
+															<td class="product-name">
+																<a href="page-detail.html">Tulipa floriade - red</a>
+																<br><span class="amount"><strong>€28.98</strong></span>
+															</td>
+															<td class="product-actions">
+																<a title="Remove this item" class="remove" href="#">
+																	<i class="fa fa-times"></i>
+																</a>
+															</td>
+														</tr>
+														<tr>
+															<td class="actions" colspan="3">
+																<div class="actions-continue">
+																	<button type="submit" class="btn btn-default">View All</button>
+																	<button type="submit" class="btn pull-right btn-primary">Checkout<i class="fa fa-angle-right ml-xs"></i></button>
+																</div>
+															</td>
+														</tr>
+													</tbody>
+												</table>
+											</div>
+										</div>-->
+                                        </div>
+
+                                       <div id="search_block_top" onclick="document.getElementById('id01').style.display='block'" class="block-search dropdown-over pull-right">
+                                            <div>
+                                                <a href="#" title="Search">
+                                                    <img alt="search" src="/img/search-icon.png" /></a>
+                                            </div> 
+                                        </div>
+                                         <div id="id01" class="modal modal1">
+                                            <div class="modal-content modal-content1 animate bg-white search-padding" action="" id="sign-in">
+                                                <div class="container-fluid">
+                                                    <div class="imgcontainer">
+                                                        <span onclick="document.getElementById('id01').style.display='none'" class="close close1" title="Close">&times;</span>
+                                                    </div>
+                                                    <div class="col-md-12" style="background: #fff; height: 100%">
+                                                        <div class="row">
+                                                            <div class="col-md-1 padding-right-0px">
+                                                                <div class="search-icon">
+                                                                    <i class="fa fa-search"></i>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-md-11">
+                                                                <input class="search_query form-control search-textbox" type="text" id="product" name="search_query" placeholder="Type your search here..." value="" autocomplete="off">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+
+                                            </div>
+                                        </div>
+                                        <!-- end #search_block_top -->
+                                    </div>
+                                    <!-- end topheader-navholder-lf -->
+                                    <div class="topheader-navholder-rg">
+                                        <span id="btn-menu"><i class="zmdi zmdi-menu"></i></span>
+                                        <nav id="main-nav">
+                                            <ul class="nav navbar-nav megamenu">
+                                                <li class="dropdown">
+                                                    <a href="service.aspx">Services <b class="caret"></b></a>
+                                                    <div id="dropdown-menu5" class="dropdown-menu">
+                                                        <ul>
+                                                            <li><a href="#" style="line-height: 20px;">Skin Care</a></li>
+                                                            <li><a href="#">Hair Care</a></li>
+                                                            <li><a href="#">Weight Management</a></li>
+                                                            <li><a href="#">Beauty tips</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </li>
+                                                <li class="dropdown">
+                                                    <a href="#">Brands <b class="caret"></b></a>
+                                                    <div id="dropdown-menu6" class="dropdown-menu">
+                                                        <ul>
+                                                            <%=strLink2 %>
+                                                            <%-- <li><a href="#">Geburtstag </a></li>
+                                                            <li><a href="#">Gute Besserung</a></li>
+                                                            <li><a href="#">Entschuldigung </a></li>
+                                                            <li><a href="#">Liebe </a></li>
+                                                            <li><a href="#">Dankeschön </a></li>
+                                                            <li><a href="#">Flowerbox  </a></li>--%>
+                                                        </ul>
+                                                    </div>
+                                                </li>
+                                                <li class="dropdown">
+                                                    <a href="#">Shop <b class="caret"></b></a>
+                                                    <div id="dropdown-menu7" class="dropdown-menu">
+                                                        <ul>
+                                                           <%=strLink1 %>
+                                                            <%--<li><a href="#">Alle Arrangement </a></li>
+                                                            <li><a href="#">Geburtstag </a></li>
+                                                            <li><a href="#">Gute Besserung </a></li>
+                                                            <li><a href="#">Entschuldigung  </a></li>
+                                                            <li><a href="#">Liebe  </a></li>
+                                                            <li><a href="#">Dankeschön</a></li>
+                                                            <li><a href="#">Flowerbox </a></li>--%>
+                                                        </ul>
+                                                    </div>
+                                                </li>
+
+                                                <!-- <li class="dropdown aligned-fullwidth">
+                                                    <a href='/category/all'>Shop <b class="caret"></b></a>
+                                                    <div id="dropdown-menu2" class="dropdown-menu">
+                                                        <div class="row">
+                                                            <div class="col-lg-3 col-md-4 col-sm-12 col-xs-12">
+                                                                <div class="block-subcategories">
+                                                                    <div class="menu-title">
+                                                                        <a href="/category/BLUMENSTRAUß" title="BLUMENSTRAUß">BLUMENSTRAUS</a>
+                                                                    </div>
+                                                                    <ul>
+                                                                        <%=strLink1 %>
+                                                                        <%--<li><a href="#" title="Bouquets 1">Blumengruß „Dornröschen“</a></li>
+                                                                        <li><a href="#" title="Bouquets 2">Blumengruß ,,Gloria"</a></li>
+                                                                        <li><a href="#" title="Bouquets 3">Blumengruß ,,Rosy</a></li>--%>
+                                                                        <li><a href="/category/BLUMENSTRAUß" title="BLUMENSTRAUß" class="underline theme-color">View All <span>&raquo;</span> </a></li>
+                                                                    </ul>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-lg-3 col-md-4 col-sm-12 col-xs-12">
+                                                                <div class="block-subcategories">
+                                                                    <div class="menu-title">
+                                                                        <a href="/category/INFINITY-COLLECTION" title="INFINITY COLLECTION">INFINITY COLLECTION</a>
+                                                                    </div>
+                                                                    <ul>
+                                                                        <%=strLink2 %>
+                                                                        <%--<li><a href="#" title="Bouquets 1">Flowerbox Infinity</a></li>
+                                                                        <li><a href="#" title="Bouquets 2">Flowerbox Infinity</a></li>
+                                                                        <li><a href="#" title="Bouquets 3">Flowerbox Infinity</a></li>--%>
+                                                                        <li><a href="/category/INFINITY-COLLECTION" title="INFINITY COLLECTION" class="underline theme-color">View All <span>&raquo;</span> </a></li>
+                                                                    </ul>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-lg-3 col-md-4 col-sm-12 col-xs-12">
+                                                                <div class="block-subcategories">
+                                                                    <div class="menu-title">
+                                                                        <a href="/category/FLOWERBOX-MIT-FRISCHEN-BLUMEN" title="Bouquets">BLUMENSTRAUS</a>
+                                                                    </div>
+                                                                    <ul>
+                                                                        <%=strLink3 %>
+                                                                        <%-- <li><a href="#" title="Bouquets 1">Flowerbox "Schnittblumen"</a></li>
+                                                                        <li><a href="#" title="Bouquets 2">Flowerbox "Schnittblumen"</a></li>
+                                                                        <li><a href="#" title="Bouquets 3">Flowerbox "Schnittblumen"</a></li>--%>
+                                                                        <li><a href="/category/FLOWERBOX-MIT-FRISCHEN-BLUMEN" title="FLOWERBOX MIT FRISCHEN BLUMEN" class="underline theme-color">View All <span>&raquo;</span> </a></li>
+                                                                    </ul>
+                                                                </div>
+                                                            </div>
+                                                            <div class="col-lg-3 col-md-4 col-sm-12 col-xs-4">
+                                                                <img src="img/menu-img.jpg" class="img-responsive" />
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </li>-->
+
+                                                <%--<li class="dropdown">
+                                                    <a href="pflegehinweis.aspx">Pflegehinweis</a>
+                                                </li>--%>
+                                             
+                                                <li><a href="about-us.aspx">About us</a></li>
+                                                <li class="dropdown">
+                                                    <a href="contact-us.aspx">Contact Us</a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div id="breadcrumb" class="clearfix">
+                <div class="container">
+                    <div class="breadcrumb clearfix">
+                        <ul class="ul-breadcrumb">
+                            <li><a href="Default.aspx" title="Home">Home</a></li>
+                            <li><a href="my-profile.aspx" title="Dashboard">Dashboard </a></li>
+                            <li><span>My profile</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div id="columns" class="columns-container" style="padding-bottom: 50px;">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="user-profile w-100">
+                                <h4 class="user-name"><%=strUserName %></h4>
+                                <hr>
+                                <ul>
+                                    <li id="liProfile" runat="server"><a href="my-profile.aspx" class="active-link"><i class="icon-user icons"></i>My profile</a></li>
+                                    <li id="liAddress" runat="server"><a href="my-addresses.aspx"><i class="icon-basket icons"></i>My address</a></li>
+                                    <li id="liOrder" runat="server"><a href="my-orders.aspx"><i class="icon-basket icons"></i>My orders</a></li>
+                                    <li id="liChange" runat="server"><a href="change-password.aspx"><i class="icon-lock icons"></i>Change Password</a></li>
+                                    <li>
+                                        <asp:LinkButton ID="lnkLogout" runat="server" CausesValidation="false" OnClick="lnkLogout_Click"><i class="icon-logout icons"></i>Logout</asp:LinkButton>
+
+
+
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </div>
+                </div>
+            </div>
+           <footer id="footer">
+                <div class="footer-center">
+                    <div class="container">
+                        <div class="row">
+
+                            <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12 col-sp-12">
+                                <div class="footer-block block">
+                                    <h4 class="title_block">Top Categories</h4>
+                                    <ul class="toggle-footer list-group bullet">
+                                        <li><a href="category/skin-whitening-injections" title="Our Policy">Skin Whitening Injections</a></li>
+                                        <li><a href="category/skin-whitening-creams" title="Gurantees">Skin Whitening Creams</a></li>
+                                        <li><a href="category/skin-whitening-pills" title="Terms & Conditions">Skin Whitening Pills</a></li>
+                                        <li><a href="category/skin-whitening-soaps" title="Terms & Conditions">Skin Whitening Soaps</a></li>
+                                        <!--<li><a href="category/skin-whitening-lotions" 
+                                        title="Terms & Conditions">Skin Whitening Soaps</a></li>-->
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12 col-sp-12">
+                                <div class="footer-block block">
+                                    <h4 class="title_block">Information</h4>
+                                    <ul class="toggle-footer list-group bullet">
+                                        <li><a href="/contact-us.aspx" title="Contact Us">Contact Us</a></li>
+                                        <li><a href="/about-us.aspx" title="About Us">About Us</a></li>
+                                        <li><a href="/privacypolicy.aspx" title="Privacy">Privacy policy</a></li>
+                                        <li><a href="/termsandconditions.aspx" title="Terms">Terms and Conditions</a></li>
+                                        <li><a href="/faqs.aspx" title="Terms">Faq's</a></li>
+                                        <li><a href="/security.aspx" title="Terms">Security</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12 col-sp-12">
+                                <div class="footer-block block">
+                                    <h4 class="title_block">Profile</h4>
+                                    <ul class="toggle-footer list-group bullet">
+                                       <li><a href="/my-orders.aspx" title="Your orders">Your orders</a></li>
+                                        <li><a href="/your-address.aspx" title="Your address">Your address</a></li>
+                                        <li><a href="/my-profile.aspx" title="Your personal data">Your personal data</a></li>
+                                        <li><a href="/change-password.aspx" title="Change password">Change password</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+
+
+                            <div class="col-lg-3 col-md-3 col-sm-3 col-xs-12 col-sp-12">
+                                <div class="block-keep block">
+                                    <h4 class="title_block">Follow us on</h4>
+                                </div>
+                                <div class="social_block margin-bottom-12">
+                                    <ul class="links">
+                                        <li><a href="https://www.facebook.com/Glutamart.in" target="_blank"><em class="fa fa-facebook"></em><span class="unvisible">facebook</span> </a></li>
+                                        <li><a href="https://twitter.com/Glutamart1" target="_blank"><em class="fa fa-twitter"></em><span class="unvisible">twitter</span> </a></li>
+                                        <!--<li><a href="#" target="_blank"><em class="fa fa-google-plus">
+                                        </em><span class="unvisible">google</span> </a></li>-->
+                                        <li class="last"><a href="https://www.instagram.com/Glutamartindia/" target="_blank"><em class="fa fa-instagram"></em><span class="unvisible">instagram</span> </a></li>
+                                    </ul>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-12">
+                                        <img src="img/payments.png" alt="Payment Options" width="250" class="img-responsive" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-copyright">
+                    <div class="container">
+                        <div class="row">
+                            <div class="text-center col-lg-6 col-md-6 col-sm-6 col-xs-12 col-sp-12">
+                                Copyright  © 2020 - All rights reserved.
+                            </div>
+                            <div class="text-center col-lg-5 col-md-5 col-sm-5 col-xs-12 col-sp-12">
+                                Website developed by <a href="https://www.nextwebi.com/" title="Nextwebi IT Solutions Pvt. Ltd.">Nextwebi IT Solutions Pvt. Ltd.</a>
+                            </div>
+                             <div class="text-center col-lg-1 col-md-1 col-sm-1 col-xs-12 col-sp-12">
+                                <a href="/sitemap.aspx" title="Glutamart Sitemap">Sitemap</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+            <div class="go-up">
+                <a href="#"><i class="fa fa-chevron-up"></i></a>
+            </div>
+
+               <div class="fixed-bottom-phone">
+
+        <a href="https://wa.me/919663977155" target="_blank"><img src="/img/about-us/whatsapp-new.png" alt="whatsapp image"></a>
+    </div>
+            <div class="fixed-call-btn">
+            <a href="tel:+919663977155" target="_blank" class="btn-sonar">
+<img class=" ls-is-cached lazyloaded" src="/img/about-us/call-icon.png">
+</a>
+                </div>
+             <div class="footer-contact mobile-cnt">
+        <ul>
+            <li><a href="https://api.whatsapp.com/send?phone=+919663977155 &amp;text= Hi, I am looking for your services. please contact me.">Whatsapp</a></li>
+            <li><a href="tel:+919663977155" id="callModal2" class="mn-has-sub">Call Now</a></li>
+        </ul>
+    </div>
+
+
+            <script src="vendor/jquery/jquery.min.js"></script>
+            <script src="vendor/jquery/jquery-ui.min.js"></script>
+            <script src="vendor/owl.carousel/owl.carousel.min.js"></script>
+            <script src="vendor/magnific-popup/jquery.magnific-popup.js"></script>
+            <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+            <script src="vendor/nivo-slider/js/jquery.nivo.slider.js"></script>
+            <script src="vendor/slider-range/js/tmpl.js"></script>
+            <script src="vendor/slider-range/js/jquery.dependClass-0.1.js"></script>
+            <script src="vendor/slider-range/js/draggable-0.1.js"></script>
+            <script src="vendor/slider-range/js/jquery.slider.js"></script>
+            <script src="js/theme.js"></script>
+            <script src="js/custom.js"></script>
+        </div>
+    </form>
+</body>
+</html>
